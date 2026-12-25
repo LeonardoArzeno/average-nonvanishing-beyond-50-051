@@ -1,0 +1,18 @@
+[1/5] Checking exact Vaughan identity for mu(n) on n = 1..500...
+  OK: Vaughan identity verified for all n = 1..500 and U in {8, 13, 20}.
+[2/5] Checking exact elementary coupled A*S <= Q^{theta_3} bound (delta_0 < 2/9)...
+  OK: Elementary threshold delta_0 < 2/9 = 0.222222 at beta = 1/9.
+[3/5] Checking exact l^2-norm bound for Mobius-sifted c_{n''} (g | h_1 l_2 s)...
+  OK: 457 Mobius-sifted l^2 instances verified; max tot / (3*tau_3(g)*H_1/g) = 0.2721.
+[4/5] Checking exact symbolic thresholds, 8/16-branch HiGHS LP, Region 3 sharp bound, and Ramanujan bound...
+  OK: HiGHS LP over all 8 Type I and 16 Type II branches + Region 3 sharp bound verified for theta in {0, 7/64, 1/9, 1/6}.
+  OK: At theta=7/64, theta_3=239/1000 (u=(theta_3+1/4)/2): Type I = 1.81364, Type II off = 1.99898, diag/Ram = 1.99725 < 2.
+  OK: Clean k=0 Ramanujan bound (Sigma_Ram << W' ||c_g||_1^2 << W' H1^2 L2 S / g^2) verified numerically.
+[5/5] Checking exact rational Bui quadratic-form certificates...
+  Elementary (1, 2/9)                 : 50.041271%  (exact rational match!)
+  Spectral uncond (1, 41/171)         : 50.051646%  (exact rational match!)
+  Fixed slack (999999/10^6, 239/1000) : 50.051136%  (exact rational match!)
+  Selberg (1, 1/4)                    : 50.058398%  (exact rational match!)
+  OK: Closed-form linear formula b^T G^{-1} b = 1/2 + d^3/(36 - 15d + 12d^2 - 2d^3) verified.
+
+ALL VERIFICATIONS PASSED
