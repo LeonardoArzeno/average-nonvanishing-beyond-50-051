@@ -1,7 +1,10 @@
 # Unconditional Average Non-Vanishing Beyond 50.051% for Dirichlet $`L`$-Functions via Spectral Tail Dispersion
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25633928.svg)](https://doi.org/10.5281/zenodo.25633928)
+
 **Author:** Leonardo Arzeno ([ORCID: 0009-0006-0536-4673](https://orcid.org/0009-0006-0536-4673))  
 **Date:** December 25, 2026  
+**Zenodo:** [10.5281/zenodo.25633928](https://doi.org/10.5281/zenodo.25633928) (v1.0.0; all versions: [10.5281/zenodo.25633927](https://doi.org/10.5281/zenodo.25633927))  
 **GitHub Release:** [v1.0.0](https://github.com/LeonardoArzeno/average-nonvanishing-beyond-50-051/releases/tag/v1.0.0)  
 **MSC 2020:** Primary 11M06, 11M20; Secondary 11L05, 11F72, 11N36
 
